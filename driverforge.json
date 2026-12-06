@@ -1,19 +1,19 @@
 {
-    "version": "1.2.2",
+    "version": "1.3.0",
     "architecture": {
         "64bit": {
-            "url": "https://releases.driverforge.com/driverforge-releases/driverforge-cli/v1.2.2/driverforge_1.2.2_windows_amd64.zip",
+            "url": "https://releases.driverforge.com/driverforge-releases/driverforge-cli/v1.3.0/driverforge_1.3.0_windows_amd64.zip",
             "bin": [
                 "driverforge.exe"
             ],
-            "hash": "2676b2a28493f79cc3ee6176b1211d8629037a2a3d62b6b47bfbaec16b4f441a"
+            "hash": "74a748630a433cd7e8acab4d68b3687a30aecf74bd08d58d45c2f97649a21ca2"
         },
         "arm64": {
-            "url": "https://releases.driverforge.com/driverforge-releases/driverforge-cli/v1.2.2/driverforge_1.2.2_windows_arm64.zip",
+            "url": "https://releases.driverforge.com/driverforge-releases/driverforge-cli/v1.3.0/driverforge_1.3.0_windows_arm64.zip",
             "bin": [
                 "driverforge.exe"
             ],
-            "hash": "ba8f33f33e58c315aebd0404978e2e468b7236b1884c27e25af8dc2ce870d58c"
+            "hash": "4e123bbd1a5acd0d2ef6ac5e9dff6ac343d5442299fcf4e0295e157f1419900f"
         }
     },
     "homepage": "https://go.driverforge.com/app",
